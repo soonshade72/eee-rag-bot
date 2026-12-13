@@ -8,7 +8,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_community.vectorstores import Chroma
 from langchain_core.runnables import RunnableParallel, RunnablePassthrough
 
-GOOGLE_API_KEY = "AQ.Ab8RN6JWj-AJs5Mii_4tiFHhdsdeaq7nU59a67mmN15MqioZ9g"
+GOOGLE_API_KEY = ""
 
 model = ChatGoogleGenerativeAI(model="gemini-3.1-flash-lite", google_api_key=GOOGLE_API_KEY)
 TARGET_URL = "https://currents.nitt.edu/"
