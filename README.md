@@ -2,7 +2,6 @@
 
 An internal Retrieval-Augmented Generation (RAG) web chatbot built for the Electrical & Electronics Engineering (EEE) department to answer queries using departmental documents, syllabus notes, manuals, and guidelines.
 
-> **Important:** Always verify critical academic, safety, or administrative decisions against official departmental documents.
 
 ---
 
